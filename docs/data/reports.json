@@ -32,10 +32,10 @@
     "file": "data/2476/report.md",
     "date": "2026-11-28",
     "quote": {
-      "price": 81.9,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 87.1
+      "price": 80.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 81.9
     },
     "intel": {
       "tips": [
@@ -89,10 +89,10 @@
     "file": "data/3017/report.md",
     "date": "2026-11-17",
     "quote": {
-      "price": 2285,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 2535
+      "price": 2335,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 2285
     },
     "intel": {
       "tips": [
@@ -146,10 +146,10 @@
     "file": "data/2409/report.md",
     "date": "2026-10-27",
     "quote": {
-      "price": 22.65,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 24.05
+      "price": 21.7,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 22.65
     },
     "intel": {
       "received": "2026-10-27",
@@ -200,10 +200,10 @@
     "file": "data/1815/report.md",
     "date": "2026-10-27",
     "quote": {
-      "price": 104,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 113
+      "price": 99.1,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 104
     },
     "intel": {
       "received": "2026-10-27",
@@ -253,10 +253,10 @@
     "file": "data/2303/report.md",
     "date": "2026-10-27",
     "quote": {
-      "price": 83.4,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 88.1
+      "price": 82.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 83.4
     },
     "intel": {
       "received": "2026-10-27",
@@ -306,10 +306,10 @@
     "file": "data/2408/report.md",
     "date": "2026-10-27",
     "quote": {
-      "price": 303,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 325
+      "price": 286.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 303
     },
     "intel": {
       "received": "2026-10-27",
@@ -359,10 +359,10 @@
     "file": "data/1303/report.md",
     "date": "2026-10-27",
     "quote": {
-      "price": 222.5,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 247
+      "price": 201.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 222.5
     },
     "intel": {
       "received": "2026-10-27",
@@ -412,10 +412,10 @@
     "file": "data/1718/report.md",
     "date": "2026-06-25",
     "quote": {
-      "price": 7.73,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 8.06
+      "price": 7.46,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 7.73
     },
     "intel": {
       "note": "data/1718/intel/intel.md",
@@ -482,10 +482,10 @@
     "file": "data/6226/report.md",
     "date": "2026-06-26",
     "quote": {
-      "price": 21.7,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 23.65
+      "price": 21.3,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 21.7
     },
     "intel": {
       "received": "2026-06-26",
@@ -534,10 +534,10 @@
     "file": "data/1449/report.md",
     "date": "2026-06-08",
     "quote": {
-      "price": 9.72,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 10.05
+      "price": 9.78,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 9.72
     },
     "intel": {
       "received": "2026-06-08",
@@ -616,10 +616,10 @@
     "file": "data/3029/report.md",
     "date": "2026-06-01",
     "quote": {
-      "price": 145,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 150
+      "price": 150,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 145
     },
     "intel": {
       "received": "2026-06-01",
@@ -668,10 +668,10 @@
     "file": "data/3147/report.md",
     "date": "2026-06-01",
     "quote": {
-      "price": 283,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 298
+      "price": 308.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 283
     },
     "intel": {
       "received": "2026-06-01",
@@ -720,10 +720,10 @@
     "file": "data/6112/report.md",
     "date": "2026-06-01",
     "quote": {
-      "price": 44.35,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 48.15
+      "price": 47.2,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 44.35
     },
     "intel": {
       "received": "2026-06-01",
@@ -772,10 +772,10 @@
     "file": "data/3293/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 785,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 818
+      "price": 795,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 785
     },
     "intel": {
       "received": "2026-07-04",
@@ -824,10 +824,10 @@
     "file": "data/8261/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 93.7,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 103.5
+      "price": 92.8,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 93.7
     },
     "intel": {
       "note": "data/8261/intel/intel.md",
@@ -888,10 +888,10 @@
     "file": "data/6435/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 161,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 172.5
+      "price": 157.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 161
     },
     "intel": {
       "received": "2026-07-04",
@@ -940,10 +940,10 @@
     "file": "data/3317/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 39.65,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 41.85
+      "price": 37.6,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 39.65
     },
     "intel": {
       "received": "2026-07-04",
@@ -992,10 +992,10 @@
     "file": "data/2481/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 85.1,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 94.5
+      "price": 82.9,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 85.1
     },
     "intel": {
       "received": "2026-07-04",
@@ -1044,10 +1044,10 @@
     "file": "data/6573/report.md",
     "date": "2026-07-04",
     "quote": {
-      "price": 9.94,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:23",
-      "prevClose": 10.65
+      "price": 9.92,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 9.94
     },
     "intel": {
       "received": "2026-07-04",
@@ -1092,10 +1092,10 @@
     "file": "data/6239/report.md",
     "date": "2026-07-06",
     "quote": {
-      "price": 189.5,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 205
+      "price": 186.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 189.5
     },
     "intel": {
       "received": "2026-07-06",
@@ -1139,10 +1139,10 @@
     "file": "data/2368/report.md",
     "date": "2026-07-06",
     "quote": {
-      "price": 648,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 719
+      "price": 640,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 648
     },
     "intel": {
       "received": "2026-07-06",
@@ -1186,10 +1186,10 @@
     "file": "data/8064/report.md",
     "date": "2026-07-06",
     "quote": {
-      "price": 72,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 79.9
+      "price": 70.1,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 72
     },
     "intel": {
       "received": "2026-07-06",
@@ -1232,10 +1232,10 @@
     "file": "data/3324/report.md",
     "date": "2026-07-08",
     "quote": {
-      "price": 816,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 906
+      "price": 808,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 816
     },
     "intel": {
       "note": "data/3324/intel/intel.md",
@@ -1304,10 +1304,10 @@
     "file": "data/6182/report.md",
     "date": "2026-08-17",
     "quote": {
-      "price": 59.1,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 65.6
+      "price": 56.2,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 59.1
     },
     "intel": {
       "received": "2026-08-17",
@@ -1357,10 +1357,10 @@
     "file": "data/4958/report.md",
     "date": "2026-09-02",
     "quote": {
-      "price": 310,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 13:30",
-      "prevClose": 344
+      "price": 286.5,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 13:30",
+      "prevClose": 310
     },
     "intel": {
       "received": "2026-09-02",
@@ -1411,10 +1411,10 @@
     "date": "2026-09-04",
     "quoteSymbol": "1196.HK",
     "quote": {
-      "price": 0.139,
-      "asOf": "2026-12-11",
-      "asOfTime": "2026/12/11 16:08",
-      "prevClose": 0.145
+      "price": 0.138,
+      "asOf": "2026-12-14",
+      "asOfTime": "2026/12/14 16:08",
+      "prevClose": 0.139
     },
     "intel": {
       "received": "2026-09-04",
